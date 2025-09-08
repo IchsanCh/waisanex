@@ -11,5 +11,5 @@ app.use("/send", sendRoute);
 
 const port = process.env.PORT || 3000;
 app.listen(port, () => {
-  console.log(`Express API running at ${appUrl}`);
+  console.log(`Express API running ats ${appUrl}`);
 });
